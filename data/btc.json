@@ -1,29 +1,29 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-02T01:11:16.910Z",
+  "updatedAt": "2026-12-02T22:41:32.312Z",
   "price": {
-    "price": 59692.6,
-    "chg": 0.2987492186817323
+    "price": 59243,
+    "chg": -0.932929103073702
   },
-  "hashrate": 966.7,
+  "hashrate": 969.6,
   "halving": {
-    "days": 497,
-    "height": 978401,
-    "date": "2028-04-12",
-    "progress": 65.9
+    "days": 496,
+    "height": 978530,
+    "date": "2028-04-11",
+    "progress": 66
   },
   "fng": 12,
-  "wma200": 68497.21049999996,
+  "wma200": 68494.96499999997,
   "ahrBase": {
-    "dma200": 71393.77399999999,
-    "expPrice": 187655.730412139,
-    "coinDays": 6541,
-    "lastTs": 1796140800000
+    "dma200": 71299.82449999999,
+    "expPrice": 187823.33704766567,
+    "coinDays": 6542,
+    "lastTs": 1796227200000
   },
   "onchain": {
-    "balancedPrice": 38232.0550955577,
-    "mvrv": 1.12211834
+    "balancedPrice": 38163.65954533034,
+    "mvrv": 1.12330173
   },
   "mstr": {
     "btc_holdings": 852500,
@@ -41,21 +41,21 @@
     "official_mnav_as_of": null,
     "yield_qtd": -1.1,
     "yield_ytd": -4.8,
-    "stock_price": 85.39,
-    "previous_close": 81.62000274658203,
-    "change_pct": 4.618962419204089,
-    "quote_at": "2026-12-01T21:00:01.000Z",
+    "stock_price": 83.97,
+    "previous_close": 85.38999938964844,
+    "change_pct": -1.6629574889311696,
+    "quote_at": "2026-12-02T21:00:01.000Z",
     "data_as_of": null,
     "mstr_price": 81.62
   },
-  "ahr999": 0.2659615285124527,
-  "wma200Ratio": 0.8714603056718644,
-  "balancedPriceRatio": 1.5613233411283682,
+  "ahr999": 0.26208132272085594,
+  "wma200Ratio": 0.8649248890046156,
+  "balancedPriceRatio": 1.552340648297417,
   "mstrComputed": {
-    "mcap": 36703521759.01,
-    "btcVal": 50887941500,
-    "basic": 0.7212616717657955,
-    "ev": 1.0060872610951148,
+    "mcap": 36093157537.229996,
+    "btcVal": 50504657500,
+    "basic": 0.7146500802867537,
+    "ev": 1.0020028263789587,
     "pctSupply": 4.305555555555555
   }
 }
