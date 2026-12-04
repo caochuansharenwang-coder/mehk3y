@@ -1,25 +1,25 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-04T10:52:59.546Z",
+  "updatedAt": "2026-12-04T19:31:27.258Z",
   "price": {
-    "price": 51292.7,
-    "chg": -3.4355844390559844
+    "price": 49403.3,
+    "chg": -3.688071570188957
   },
-  "hashrate": 976.6,
+  "hashrate": 967.3,
   "halving": {
     "days": 495,
-    "height": 978740,
+    "height": 978782,
     "date": "2028-04-12",
     "progress": 66.1
   },
   "fng": 6,
-  "wma200": 68455.27799999996,
+  "wma200": 68445.71249999997,
   "ahrBase": {
-    "dma200": 71151.402,
-    "expPrice": 187991.06773031474,
-    "coinDays": 6543,
-    "lastTs": 1796313600000
+    "dma200": 71015.062,
+    "expPrice": 188158.92253291098,
+    "coinDays": 6544,
+    "lastTs": 1796400000000
   },
   "onchain": {
     "balancedPrice": 38133.36277959888,
@@ -41,21 +41,21 @@
     "official_mnav_as_of": null,
     "yield_qtd": -1.1,
     "yield_ytd": -4.8,
-    "stock_price": 70.96,
-    "previous_close": 83.97000122070312,
-    "change_pct": -15.493629905408964,
-    "quote_at": "2026-12-03T21:00:01.000Z",
+    "stock_price": 64.69,
+    "previous_close": 70.95999908447266,
+    "change_pct": -8.835962747136856,
+    "quote_at": "2026-12-04T19:31:24.000Z",
     "data_as_of": null,
     "mstr_price": 83.97
   },
-  "ahr999": 0.19669369753406274,
-  "wma200Ratio": 0.7492877320577096,
-  "balancedPriceRatio": 1.3450872480473,
+  "ahr999": 0.18265713064141081,
+  "wma200Ratio": 0.7217880886257123,
+  "balancedPriceRatio": 1.2955400835100352,
   "mstrComputed": {
-    "mcap": 30501017730.639996,
-    "btcVal": 43727026750,
-    "basic": 0.697532395811476,
-    "ev": 1.026855144344276,
+    "mcap": 27805958807.71,
+    "btcVal": 42116313250,
+    "basic": 0.6602182542107956,
+    "ev": 1.0045318513379529,
     "pctSupply": 4.305555555555555
   }
 }
