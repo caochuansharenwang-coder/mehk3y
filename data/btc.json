@@ -1,28 +1,28 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-06T17:20:12.905Z",
+  "updatedAt": "2026-12-06T23:29:46.339Z",
   "price": {
-    "price": 46583.6,
-    "chg": 7.452344485246617
+    "price": 46420.4,
+    "chg": 8.869172840635397
   },
-  "hashrate": 969.4,
+  "hashrate": 982.8,
   "halving": {
-    "days": 493,
-    "height": 979034,
-    "date": "2028-04-12",
+    "days": 492,
+    "height": 979081,
+    "date": "2028-04-11",
     "progress": 66.2
   },
   "fng": 8,
-  "wma200": 68554.16399999996,
+  "wma200": 68553.26499999996,
   "ahrBase": {
-    "dma200": 70670.84700000001,
+    "dma200": 70670.027,
     "expPrice": 188495.0047894297,
     "coinDays": 6546,
     "lastTs": 1796572800000
   },
   "onchain": {
-    "balancedPrice": 37215.79707609645,
+    "balancedPrice": 37060.9014031546,
     "mvrv": 0.82198672
   },
   "mstr": {
@@ -30,10 +30,10 @@
     "debt": 6713700000,
     "pref": 12328606000,
     "cash": 4520600000,
-    "shares": 429833959,
-    "basic_shares": 429833959,
-    "assumed_diluted_shares": null,
-    "fully_diluted_shares": null,
+    "shares": 429904000,
+    "basic_shares": 429904000,
+    "assumed_diluted_shares": 459445000,
+    "fully_diluted_shares": 433834000,
     "usd_assets": 4520600000,
     "usd_reserve": null,
     "usd_cash": null,
@@ -45,17 +45,17 @@
     "previous_close": 70.95999908447266,
     "change_pct": -9.244643699422058,
     "quote_at": "2026-12-04T21:00:01.000Z",
-    "data_as_of": null,
+    "data_as_of": "2026-11-29",
     "mstr_price": 83.97
   },
-  "ahr999": 0.16290182651523286,
-  "wma200Ratio": 0.6795152516191434,
-  "balancedPriceRatio": 1.251715767493811,
+  "ahr999": 0.16176428924829578,
+  "wma200Ratio": 0.6771435321133141,
+  "balancedPriceRatio": 1.2525437386163716,
   "mstrComputed": {
-    "mcap": 27681306959.600002,
-    "btcVal": 39712519000,
-    "basic": 0.6970423346753704,
-    "ev": 1.0563038288030289,
+    "mcap": 27685817600.000004,
+    "btcVal": 39573391000,
+    "basic": 0.6996069050539542,
+    "ev": 1.059739037911084,
     "pctSupply": 4.305555555555555
   }
 }
