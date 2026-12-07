@@ -1,22 +1,22 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-06T23:29:46.339Z",
+  "updatedAt": "2026-12-07T04:27:28.743Z",
   "price": {
-    "price": 46420.4,
-    "chg": 8.869172840635397
+    "price": 47294.7,
+    "chg": 6.548151418961385
   },
-  "hashrate": 982.8,
+  "hashrate": 980.3,
   "halving": {
     "days": 492,
-    "height": 979081,
-    "date": "2028-04-11",
+    "height": 979112,
+    "date": "2028-04-12",
     "progress": 66.2
   },
-  "fng": 8,
-  "wma200": 68553.26499999996,
+  "fng": 6,
+  "wma200": 68557.59499999996,
   "ahrBase": {
-    "dma200": 70670.027,
+    "dma200": 70674.32,
     "expPrice": 188495.0047894297,
     "coinDays": 6546,
     "lastTs": 1796572800000
@@ -30,10 +30,10 @@
     "debt": 6713700000,
     "pref": 12328606000,
     "cash": 4520600000,
-    "shares": 429904000,
-    "basic_shares": 429904000,
-    "assumed_diluted_shares": 459445000,
-    "fully_diluted_shares": 433834000,
+    "shares": 429833959,
+    "basic_shares": 429833959,
+    "assumed_diluted_shares": null,
+    "fully_diluted_shares": null,
     "usd_assets": 4520600000,
     "usd_reserve": null,
     "usd_cash": null,
@@ -45,17 +45,17 @@
     "previous_close": 70.95999908447266,
     "change_pct": -9.244643699422058,
     "quote_at": "2026-12-04T21:00:01.000Z",
-    "data_as_of": "2026-11-29",
+    "data_as_of": "2026-11-30",
     "mstr_price": 83.97
   },
-  "ahr999": 0.16176428924829578,
-  "wma200Ratio": 0.6771435321133141,
-  "balancedPriceRatio": 1.2525437386163716,
+  "ahr999": 0.16790493685065278,
+  "wma200Ratio": 0.6898535457668844,
+  "balancedPriceRatio": 1.276134638106085,
   "mstrComputed": {
-    "mcap": 27685817600.000004,
-    "btcVal": 39573391000,
-    "basic": 0.6996069050539542,
-    "ev": 1.059739037911084,
+    "mcap": 27681306959.600002,
+    "btcVal": 40318731750,
+    "basic": 0.6865619467209556,
+    "ev": 1.042022954760025,
     "pctSupply": 4.305555555555555
   }
 }
