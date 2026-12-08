@@ -1,32 +1,61 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-07T15:57:23.742Z",
+  "updatedAt": "2026-12-08T04:47:37.262Z",
   "price": {
-    "price": 47828.7,
-    "chg": 2.716708508988762
+    "price": 47183.5,
+    "chg": -0.7018540732790369
   },
-  "hashrate": 983.8,
+  "hashrate": 987.3,
   "halving": {
-    "days": 492,
-    "height": 979170,
+    "days": 491,
+    "height": 979241,
     "date": "2028-04-12",
     "progress": 66.3
   },
-  "fng": 6,
-  "wma200": 68560.25049999997,
+  "fng": 7,
+  "wma200": 68557.05199999997,
   "ahrBase": {
-    "dma200": 70676.981,
-    "expPrice": 188495.0047894297,
-    "coinDays": 6546,
-    "lastTs": 1796572800000
+    "dma200": 70527.8585,
+    "expPrice": 188663.23238916558,
+    "coinDays": 6547,
+    "lastTs": 1796659200000
   },
   "onchain": {
-    "balancedPrice": 37060.9014031546,
+    "balancedPrice": 36760.9639895603,
     "mvrv": 0.8910893
   },
-  "mstr": null,
-  "ahr999": 0.1717114745602689,
-  "wma200Ratio": 0.6976155957889918,
-  "balancedPriceRatio": 1.2905433540245421
+  "mstr": {
+    "btc_holdings": 853000,
+    "debt": 6713700000,
+    "pref": 12025290000,
+    "cash": 4513500000,
+    "shares": 434205330,
+    "basic_shares": 434205330,
+    "assumed_diluted_shares": null,
+    "fully_diluted_shares": null,
+    "usd_assets": 4513500000,
+    "usd_reserve": null,
+    "usd_cash": null,
+    "official_mnav": 1.0564418937827833,
+    "official_mnav_as_of": null,
+    "yield_qtd": -1.9,
+    "yield_ytd": -5.7,
+    "stock_price": 65.07,
+    "previous_close": 64.4000015258789,
+    "change_pct": 1.0403702767799632,
+    "quote_at": "2026-12-07T21:00:01.000Z",
+    "data_as_of": null,
+    "mstr_price": 64.4
+  },
+  "ahr999": 0.1673140215186895,
+  "wma200Ratio": 0.6882370029563118,
+  "balancedPriceRatio": 1.2835218361901386,
+  "mstrComputed": {
+    "mcap": 28253740823.1,
+    "btcVal": 40247525500,
+    "basic": 0.7019994514470212,
+    "ev": 1.0498582259492693,
+    "pctSupply": 4.308080808080808
+  }
 }
