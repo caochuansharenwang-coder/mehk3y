@@ -1,28 +1,28 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-13T07:51:38.483Z",
+  "updatedAt": "2026-12-13T23:22:28.640Z",
   "price": {
-    "price": 48602.2,
-    "chg": 2.365461855848149
+    "price": 47690.8,
+    "chg": 0.2937892078206485
   },
-  "hashrate": 977,
+  "hashrate": 989.5,
   "halving": {
     "days": 486,
-    "height": 979947,
+    "height": 980051,
     "date": "2028-04-12",
-    "progress": 66.6
+    "progress": 66.7
   },
   "fng": 7,
-  "wma200": 68564.12499999996,
+  "wma200": 68674.25699999997,
   "ahrBase": {
-    "dma200": 69823.1835,
-    "expPrice": 189506.23802175772,
-    "coinDays": 6552,
-    "lastTs": 1797091200000
+    "dma200": 69693.27550000002,
+    "expPrice": 189675.21318641125,
+    "coinDays": 6553,
+    "lastTs": 1797177600000
   },
   "onchain": {
-    "balancedPrice": 35833.665677746685,
+    "balancedPrice": 35704.053479694056,
     "mvrv": 0.92934748
   },
   "mstr": {
@@ -30,10 +30,10 @@
     "debt": 6713700000,
     "pref": 12025290000,
     "cash": 4513500000,
-    "shares": 434205330,
-    "basic_shares": 434205330,
-    "assumed_diluted_shares": null,
-    "fully_diluted_shares": null,
+    "shares": 434276000,
+    "basic_shares": 434276000,
+    "assumed_diluted_shares": 463812000,
+    "fully_diluted_shares": 438201000,
     "usd_assets": 4513500000,
     "usd_reserve": null,
     "usd_cash": null,
@@ -45,17 +45,17 @@
     "previous_close": 64.33000183105469,
     "change_pct": -6.48220381215917,
     "quote_at": "2026-12-11T21:00:02.000Z",
-    "data_as_of": null,
+    "data_as_of": "2026-12-06",
     "mstr_price": 64.4
   },
-  "ahr999": 0.1785207489300582,
-  "wma200Ratio": 0.7088575840499682,
-  "balancedPriceRatio": 1.3563278855443135,
+  "ahr999": 0.17205518232002145,
+  "wma200Ratio": 0.6944494499591022,
+  "balancedPriceRatio": 1.3357250886688024,
   "mstrComputed": {
-    "mcap": 26121792652.8,
-    "btcVal": 41457676600,
-    "basic": 0.630083371647508,
-    "ev": 0.9758458662726506,
+    "mcap": 26126044160,
+    "btcVal": 40680252400,
+    "basic": 0.6422291558839984,
+    "ev": 0.992726467209658,
     "pctSupply": 4.308080808080808
   }
 }
