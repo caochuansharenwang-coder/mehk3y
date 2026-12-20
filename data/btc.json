@@ -1,25 +1,25 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-20T10:59:51.405Z",
+  "updatedAt": "2026-12-20T16:00:08.958Z",
   "price": {
-    "price": 46396.5,
-    "chg": -1.6339744568259238
+    "price": 46384.5,
+    "chg": -1.8655998036656198
   },
-  "hashrate": 917.9,
+  "hashrate": 915.2,
   "halving": {
     "days": 480,
-    "height": 980913,
+    "height": 980948,
     "date": "2028-04-13",
     "progress": 67.1
   },
   "fng": 13,
-  "wma200": 68667.78549999995,
+  "wma200": 68783.39249999997,
   "ahrBase": {
-    "dma200": 68922.63050000001,
-    "expPrice": 190691.6885861172,
-    "coinDays": 6559,
-    "lastTs": 1797696000000
+    "dma200": 68834.98900000002,
+    "expPrice": 190861.5392384253,
+    "coinDays": 6560,
+    "lastTs": 1797782400000
   },
   "onchain": {
     "balancedPrice": 34525.573249220964,
@@ -30,10 +30,10 @@
     "debt": 6713700000,
     "pref": 11691109000,
     "cash": 4527400000,
-    "shares": 439828000,
-    "basic_shares": 439828000,
-    "assumed_diluted_shares": 469360000,
-    "fully_diluted_shares": 443749000,
+    "shares": 439753703,
+    "basic_shares": 439753703,
+    "assumed_diluted_shares": null,
+    "fully_diluted_shares": null,
     "usd_assets": 4527400000,
     "usd_reserve": null,
     "usd_cash": null,
@@ -45,17 +45,17 @@
     "previous_close": 58.79999923706055,
     "change_pct": 0.5952394004774965,
     "quote_at": "2026-12-18T21:00:01.000Z",
-    "data_as_of": "2026-12-13",
+    "data_as_of": null,
     "mstr_price": 60.16
   },
-  "ahr999": 0.16378602058631378,
-  "wma200Ratio": 0.675666175371274,
-  "balancedPriceRatio": 1.3438299681540231,
+  "ahr999": 0.1637638688117543,
+  "wma200Ratio": 0.6743560954775533,
+  "balancedPriceRatio": 1.343482399703432,
   "mstrComputed": {
-    "mcap": 26015826200,
-    "btcVal": 39599412750,
-    "basic": 0.6569750507221853,
-    "ev": 1.0066585921730773,
+    "mcap": 26011431532.45,
+    "btcVal": 39589170750,
+    "basic": 0.6570340080298348,
+    "ev": 1.0067926807853713,
     "pctSupply": 4.3106060606060606
   }
 }
