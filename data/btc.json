@@ -1,39 +1,39 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-20T05:26:47.258Z",
+  "updatedAt": "2026-12-20T10:59:51.405Z",
   "price": {
-    "price": 46343,
-    "chg": -1.2827722536063262
+    "price": 46396.5,
+    "chg": -1.6339744568259238
   },
-  "hashrate": 920.1,
+  "hashrate": 917.9,
   "halving": {
     "days": 480,
-    "height": 980879,
+    "height": 980913,
     "date": "2028-04-13",
     "progress": 67.1
   },
   "fng": 13,
-  "wma200": 68667.48949999997,
+  "wma200": 68667.78549999995,
   "ahrBase": {
-    "dma200": 68922.36300000001,
+    "dma200": 68922.63050000001,
     "expPrice": 190691.6885861172,
     "coinDays": 6559,
     "lastTs": 1797696000000
   },
   "onchain": {
     "balancedPrice": 34525.573249220964,
-    "mvrv": 0.91331917
+    "mvrv": 0.94106624
   },
   "mstr": {
     "btc_holdings": 853500,
     "debt": 6713700000,
     "pref": 11691109000,
     "cash": 4527400000,
-    "shares": 439753703,
-    "basic_shares": 439753703,
-    "assumed_diluted_shares": null,
-    "fully_diluted_shares": null,
+    "shares": 439828000,
+    "basic_shares": 439828000,
+    "assumed_diluted_shares": 469360000,
+    "fully_diluted_shares": 443749000,
     "usd_assets": 4527400000,
     "usd_reserve": null,
     "usd_cash": null,
@@ -45,17 +45,17 @@
     "previous_close": 58.79999923706055,
     "change_pct": 0.5952394004774965,
     "quote_at": "2026-12-18T21:00:01.000Z",
-    "data_as_of": null,
+    "data_as_of": "2026-12-13",
     "mstr_price": 60.16
   },
-  "ahr999": 0.16340914787848326,
-  "wma200Ratio": 0.6748899710393522,
-  "balancedPriceRatio": 1.3422803921451378,
+  "ahr999": 0.16378602058631378,
+  "wma200Ratio": 0.675666175371274,
+  "balancedPriceRatio": 1.3438299681540231,
   "mstrComputed": {
-    "mcap": 26011431532.45,
-    "btcVal": 39553750500,
-    "basic": 0.6576223797652261,
-    "ev": 1.0076016625847821,
+    "mcap": 26015826200,
+    "btcVal": 39599412750,
+    "basic": 0.6569750507221853,
+    "ev": 1.0066585921730773,
     "pctSupply": 4.3106060606060606
   }
 }
