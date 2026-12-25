@@ -1,54 +1,61 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2026-12-25T09:44:10.266Z",
+  "updatedAt": "2026-12-25T16:52:10.444Z",
   "price": {
-    "price": 50280,
-    "chg": 4.262788677077733
+    "price": 49445.5,
+    "chg": -0.9701601645507031
   },
-  "hashrate": 840.8,
+  "hashrate": 842.6,
   "halving": {
     "days": 475,
-    "height": 981539,
+    "height": 981575,
     "date": "2028-04-13",
     "progress": 67.4
   },
   "fng": 15,
-  "wma200": 68802.71799999996,
+  "wma200": 68798.69749999997,
   "ahrBase": {
-    "dma200": 68553.0765,
-    "expPrice": 191542.1962106066,
-    "coinDays": 6564,
-    "lastTs": 1798128000000
+    "dma200": 68490.586,
+    "expPrice": 191712.6744116227,
+    "coinDays": 6565,
+    "lastTs": 1798214400000
   },
   "onchain": {
     "balancedPrice": 34126.20425092394,
     "mvrv": 0.99061156
   },
   "mstr": {
-    "btc_holdings": null,
-    "debt": null,
-    "pref": null,
-    "cash": null,
-    "shares": null,
-    "basic_shares": null,
+    "btc_holdings": 855000,
+    "debt": 6713700000,
+    "pref": 11338098000,
+    "cash": 4740000000,
+    "shares": 450687165,
+    "basic_shares": 450687165,
     "assumed_diluted_shares": null,
     "fully_diluted_shares": null,
-    "usd_assets": null,
+    "usd_assets": 4740000000,
     "usd_reserve": null,
     "usd_cash": null,
-    "official_mnav": null,
+    "official_mnav": 0.9997138140708992,
     "official_mnav_as_of": null,
-    "yield_qtd": null,
-    "yield_ytd": null,
+    "yield_qtd": -5,
+    "yield_ytd": -8.7,
     "stock_price": 65.9,
     "previous_close": 61.40999984741211,
     "change_pct": 7.311513049575606,
     "quote_at": "2026-12-24T18:00:01.000Z",
     "data_as_of": null,
-    "mstr_price": null
+    "mstr_price": 65.9
   },
-  "ahr999": 0.19253031689278072,
-  "wma200Ratio": 0.7307850832288344,
-  "balancedPriceRatio": 1.4733545996003559
+  "ahr999": 0.18619663932017255,
+  "wma200Ratio": 0.7186981991919255,
+  "balancedPriceRatio": 1.4489012500902823,
+  "mstrComputed": {
+    "mcap": 29700284173.500004,
+    "btcVal": 42275902500,
+    "basic": 0.7025345981318791,
+    "ev": 1.01565809937393,
+    "pctSupply": 4.318181818181818
+  }
 }
