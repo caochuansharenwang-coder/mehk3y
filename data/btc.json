@@ -1,61 +1,54 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2027-01-01T03:37:56.767Z",
+  "updatedAt": "2027-01-01T11:50:38.830Z",
   "price": {
-    "price": 49281.4,
-    "chg": -3.441749284846582
+    "price": 49519.8,
+    "chg": -3.0428457587926485
   },
-  "hashrate": 980.6,
+  "hashrate": 980.3,
   "halving": {
     "days": 468,
-    "height": 982564,
+    "height": 982614,
     "date": "2028-04-13",
     "progress": 67.9
   },
   "fng": 19,
-  "wma200": 68935.40399999997,
+  "wma200": 68936.59649999997,
   "ahrBase": {
-    "dma200": 68040.142,
+    "dma200": 68041.334,
     "expPrice": 192738.1865274216,
     "coinDays": 6571,
     "lastTs": 1798732800000
   },
   "onchain": {
     "balancedPrice": 33937.42129906221,
-    "mvrv": 1.00672604
+    "mvrv": 0.99498173
   },
   "mstr": {
-    "btc_holdings": 855000,
-    "debt": 6713700000,
-    "pref": 11338098000,
-    "cash": 4740000000,
-    "shares": 450687165,
-    "basic_shares": 450687165,
+    "btc_holdings": null,
+    "debt": null,
+    "pref": null,
+    "cash": null,
+    "shares": null,
+    "basic_shares": null,
     "assumed_diluted_shares": null,
     "fully_diluted_shares": null,
-    "usd_assets": 4740000000,
+    "usd_assets": null,
     "usd_reserve": null,
     "usd_cash": null,
-    "official_mnav": 0.9997138140708992,
+    "official_mnav": null,
     "official_mnav_as_of": null,
-    "yield_qtd": -5,
-    "yield_ytd": -8.7,
+    "yield_qtd": null,
+    "yield_ytd": null,
     "stock_price": 64.1,
     "previous_close": 62.41999816894531,
     "change_pct": 2.6914480620579426,
     "quote_at": "2026-12-31T21:00:00.000Z",
     "data_as_of": null,
-    "mstr_price": 65.9
+    "mstr_price": null
   },
-  "ahr999": 0.18519663616692986,
-  "wma200Ratio": 0.7148924520700571,
-  "balancedPriceRatio": 1.4521256510836251,
-  "mstrComputed": {
-    "mcap": 28889047276.499996,
-    "btcVal": 42135597000,
-    "basic": 0.6856209317860145,
-    "ev": 1.001391945504182,
-    "pctSupply": 4.318181818181818
-  }
+  "ahr999": 0.18698948087216516,
+  "wma200Ratio": 0.7183383357198382,
+  "balancedPriceRatio": 1.4591503450902552
 }
