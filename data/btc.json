@@ -1,28 +1,28 @@
 {
   "version": 1,
   "asset": "btc",
-  "updatedAt": "2027-01-01T19:16:59.026Z",
+  "updatedAt": "2027-01-02T00:51:09.539Z",
   "price": {
-    "price": 49034.4,
-    "chg": -0.29524436961666445
+    "price": 46870.8,
+    "chg": -4.731048164167937
   },
-  "hashrate": 971.9,
+  "hashrate": 976.5,
   "halving": {
-    "days": 468,
-    "height": 982649,
+    "days": 467,
+    "height": 982690,
     "date": "2028-04-13",
     "progress": 67.9
   },
-  "fng": 19,
-  "wma200": 68934.16899999997,
+  "fng": 12,
+  "wma200": 68923.34449999996,
   "ahrBase": {
-    "dma200": 67955.0405,
+    "dma200": 67944.2225,
     "expPrice": 192909.5463856219,
     "coinDays": 6572,
     "lastTs": 1798819200000
   },
   "onchain": {
-    "balancedPrice": 33937.42129906221,
+    "balancedPrice": 33908.278886424756,
     "mvrv": 0.99498173
   },
   "mstr": {
@@ -48,7 +48,7 @@
     "data_as_of": null,
     "mstr_price": null
   },
-  "ahr999": 0.18341140407965287,
-  "wma200Ratio": 0.7113221311190395,
-  "balancedPriceRatio": 1.4448475494911854
+  "ahr999": 0.16760944164182195,
+  "wma200Ratio": 0.6800424491878805,
+  "balancedPriceRatio": 1.3822818951381461
 }
